@@ -1,0 +1,55 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: repo-1
+  name: repo-1
+  namespace: m-jaloldinov
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: repo-1
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: repo-1
+    spec:
+      containers:
+      - image: muzaffarjaloldinov/repo-1:1.0.0
+        name: repo-1
+        ports:
+        - containerPort: 5000
+        resources:
+          limits:
+            cpu: 200m
+            memory: 128Mi
+          requests:
+            cpu: 100m
+            memory: 64Mi  
+        env:
+          - name: ENVIRONMENT
+            valueFrom:
+              configMapKeyRef:
+                name: info
+                key: env
+          - name: LOG_LEVEL
+            valueFrom:
+              configMapKeyRef:
+                name: info
+                key: log_leveI
+          - name: GRPC_PORT
+            valueFrom:
+              configMapKeyRef:
+                name: info
+                key: grpc_port   
+          - name: DB_URI
+            valueFrom:
+              secretKeyRef:
+                name: database
+                key: DB_URI
+          - name: POD_IP
+            valueFrom:
+              fieldRef:
+                fieldPath: status.podIP        

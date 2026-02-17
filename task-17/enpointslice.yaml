@@ -1,0 +1,65 @@
+addressType: IPv4
+apiVersion: discovery.k8s.io/v1
+endpoints:
+- addresses:
+  - 10.233.66.15
+  conditions:
+    ready: true
+    serving: true
+    terminating: false
+  nodeName: worker-node01
+  targetRef:
+    kind: Pod
+    name: repo-1-587666c8bc-gwck5
+    namespace: m-jaloldinov
+    uid: 727396b5-0fdb-4e02-aa06-610d28d1d045
+- addresses:
+  - 10.233.65.84
+  conditions:
+    ready: true
+    serving: true
+    terminating: false
+  nodeName: worker-node02
+  targetRef:
+    kind: Pod
+    name: repo-1-587666c8bc-qp5tf
+    namespace: m-jaloldinov
+    uid: 8619fce4-0e93-414c-a25e-02c9b831496b
+- addresses:
+  - 10.233.66.17
+  conditions:
+    ready: true
+    serving: true
+    terminating: false
+  nodeName: worker-node01
+  targetRef:
+    kind: Pod
+    name: repo-1-587666c8bc-jfvgk
+    namespace: m-jaloldinov
+    uid: 5b3e874d-7a37-4d35-bf5d-4ff59c3e6ded
+kind: EndpointSlice
+metadata:
+  annotations:
+    endpoints.kubernetes.io/last-change-trigger-time: "2026-02-13T14:57:13Z"
+  creationTimestamp: "2026-02-13T14:45:30Z"
+  generateName: repo-1-
+  generation: 3
+  labels:
+    app: repo-1
+    endpointslice.kubernetes.io/managed-by: endpointslice-controller.k8s.io
+    kubernetes.io/service-name: repo-1
+  name: repo-1-g8n7g
+  namespace: m-jaloldinov
+  ownerReferences:
+  - apiVersion: v1
+    blockOwnerDeletion: true
+    controller: true
+    kind: Service
+    name: repo-1
+    uid: 5bca645c-441d-4c3d-b28a-b88ee2d10847
+  resourceVersion: "6479517"
+  uid: 41f2780d-6160-434e-b56c-f869a271db16
+ports:
+- name: ""
+  port: 5000
+  protocol: TCP

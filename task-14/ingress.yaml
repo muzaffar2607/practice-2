@@ -1,0 +1,24 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  creationTimestamp: "2026-02-13T15:44:19Z"
+  generation: 1
+  name: repo-1-ingress
+  namespace: m-jaloldinov
+  resourceVersion: "6486566"
+  uid: 620042b1-678b-491c-8052-e745fa4592dd
+spec:
+  ingressClassName: nginx
+  rules:
+  - host: muzaffar.jaloldinov.uz
+    http:
+      paths:
+      - backend:
+          service:
+            name: repo-1
+            port:
+              number: 80
+        path: /
+        pathType: Prefix
+status:
+  loadBalancer: {}

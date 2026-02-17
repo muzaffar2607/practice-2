@@ -1,0 +1,4 @@
+NAME                      READY   STATUS    RESTARTS   AGE
+repo-1-587666c8bc-gwck5   1/1     Running   0          21m
+repo-1-587666c8bc-jfvgk   1/1     Running   0          3m35s
+repo-1-587666c8bc-qp5tf   1/1     Running   0          3m36s

@@ -1,0 +1,3 @@
+NAMESPACE      NAME     READY   STATUS    RESTARTS   AGE
+m-jaloldinov   nginx1   1/1     Running   0          9m54s
+m-jaloldinov   nginx2   1/1     Running   0          9m54s

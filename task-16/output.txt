@@ -1,0 +1,2 @@
+NAME           ADDRESSTYPE   PORTS   ENDPOINTS                                AGE
+repo-1-g8n7g   IPv4          5000    10.233.66.15,10.233.65.84,10.233.66.17   14m

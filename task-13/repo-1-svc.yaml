@@ -1,0 +1,28 @@
+apiVersion: v1
+kind: Service
+metadata:
+  creationTimestamp: "2026-02-13T15:42:56Z"
+  labels:
+    app: repo-1
+  name: repo-1
+  namespace: m-jaloldinov
+  resourceVersion: "6486357"
+  uid: 5bd434cc-5421-438c-a794-db4f52897fd6
+spec:
+  clusterIP: 10.233.1.88
+  clusterIPs:
+  - 10.233.1.88
+  internalTrafficPolicy: Cluster
+  ipFamilies:
+  - IPv4
+  ipFamilyPolicy: SingleStack
+  ports:
+  - port: 80
+    protocol: TCP
+    targetPort: 5000
+  selector:
+    app: repo-1
+  sessionAffinity: None
+  type: ClusterIP
+status:
+  loadBalancer: {}

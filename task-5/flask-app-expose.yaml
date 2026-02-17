@@ -1,0 +1,30 @@
+apiVersion: v1
+kind: Service
+metadata:
+  creationTimestamp: "2026-02-13T10:17:21Z"
+  labels:
+    app: flask-app
+  name: flask-app
+  namespace: m-jaloldinov
+  resourceVersion: "6429207"
+  uid: cd038895-a003-4c4b-9199-b9c846e857b9
+spec:
+  clusterIP: 10.233.37.230
+  clusterIPs:
+  - 10.233.37.230
+  externalTrafficPolicy: Cluster
+  internalTrafficPolicy: Cluster
+  ipFamilies:
+  - IPv4
+  ipFamilyPolicy: SingleStack
+  ports:
+  - nodePort: 30505
+    port: 5000
+    protocol: TCP
+    targetPort: 5000
+  selector:
+    app: flask-app
+  sessionAffinity: None
+  type: NodePort
+status:
+  loadBalancer: {}
